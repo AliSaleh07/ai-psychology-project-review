@@ -1,0 +1,15 @@
+flowchart LR
+  A[AI assistance] --> B[Lower immediate cognitive demand]
+  B --> C[Higher immediate speed or performance]
+  B --> D{Learning goal present?}
+  D -- Yes --> E[Verify, explain, retrieve, revise]
+  E --> F[Potentially preserved learning]
+  D -- No --> G[Less internal practice]
+  G --> H[Potential memory or skill cost]
+  I[Task difficulty, confidence, time pressure] -.shapes choice.-> A
+  classDef good fill:#d7f0ed,stroke:#2a7f78;
+  classDef caution fill:#fff0c2,stroke:#c48a00;
+  classDef risk fill:#f8d7d2,stroke:#b44a3c;
+  class A,B,C,E,F good;
+  class D,I caution;
+  class G,H risk;

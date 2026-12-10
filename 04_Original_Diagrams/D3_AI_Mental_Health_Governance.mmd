@@ -1,0 +1,16 @@
+flowchart LR
+  A[User need] --> B[Purpose-built tool]
+  B --> C[Privacy and consent]
+  C --> D[Evidence and safety testing]
+  D --> E[Human oversight]
+  E --> F{Risk detected?}
+  F -- No --> G[Bounded support and monitoring]
+  F -- Yes --> H[Escalate to qualified human or emergency service]
+  G --> I[Audit, feedback, and improvement]
+  I --> D
+  classDef process fill:#d7f0ed,stroke:#2a7f78;
+  classDef decision fill:#fff0c2,stroke:#c48a00;
+  classDef danger fill:#f8d7d2,stroke:#b44a3c;
+  class A,B,C,D,E,G,I process;
+  class F decision;
+  class H danger;

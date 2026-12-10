@@ -1,0 +1,21 @@
+flowchart TB
+  U[AI use] --> P1[Potential benefits]
+  U --> R1[Potential risks]
+  P1 --> P2[Access, scaffolding, support]
+  R1 --> R2[Offloading, misinformation, dependency]
+  R1 --> R3[Privacy, surveillance, job insecurity]
+  R1 --> R4[Displacement of human contact]
+  G[Protective conditions] --> G1[Transparency and user control]
+  G --> G2[Human relationships and oversight]
+  G --> G3[Critical thinking and digital literacy]
+  G --> G4[Age-appropriate safeguards]
+  G1 -.reduces.-> R2
+  G2 -.reduces.-> R4
+  G3 -.reduces.-> R2
+  G4 -.reduces.-> R3
+  classDef benefit fill:#d7f0ed,stroke:#2a7f78;
+  classDef risk fill:#f8d7d2,stroke:#b44a3c;
+  classDef protect fill:#fff0c2,stroke:#c48a00;
+  class P1,P2 benefit;
+  class R1,R2,R3,R4 risk;
+  class G,G1,G2,G3,G4 protect;

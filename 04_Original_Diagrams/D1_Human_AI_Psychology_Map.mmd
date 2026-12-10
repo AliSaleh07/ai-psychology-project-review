@@ -1,0 +1,20 @@
+flowchart LR
+  A[AI system and design] --> B[Interaction context]
+  B --> C1[Cognitive processes]
+  B --> C2[Emotion and well-being]
+  B --> C3[Behavior and habits]
+  B --> C4[Relationships and social behavior]
+  B --> C5[Development and identity]
+  C1 --> D[Individual outcomes]
+  C2 --> D
+  C3 --> D
+  C4 --> D
+  C5 --> D
+  E[User goals, age, skills, culture, social context] -.moderates.-> B
+  F[Human oversight, privacy, transparency] -.protects.-> D
+  classDef core fill:#0b1f33,color:#fff,stroke:#0b1f33;
+  classDef path fill:#d7f0ed,stroke:#2a7f78,color:#102a2a;
+  classDef mod fill:#fff0c2,stroke:#c48a00,color:#3d2b00;
+  class A,B,D core;
+  class C1,C2,C3,C4,C5 path;
+  class E,F mod;

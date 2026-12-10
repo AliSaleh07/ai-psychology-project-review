@@ -1,0 +1,16 @@
+flowchart TB
+  A[AI across the lifespan]
+  A --> B[Children: source evaluation, privacy, caregiver support]
+  A --> C[Adolescents: identity, social sensitivity, persuasive design]
+  A --> D[University students: learning process, authorship, metacognition]
+  A --> E[Working adults: autonomy, surveillance, job insecurity]
+  A --> F[Older adults: accessibility, memory support, companionship]
+  B --> G[Safeguard: age-appropriate defaults]
+  C --> G
+  D --> H[Safeguard: active learning and verification]
+  E --> I[Safeguard: transparency and worker consultation]
+  F --> J[Safeguard: agency, privacy, human contact]
+  classDef stage fill:#d7f0ed,stroke:#2a7f78;
+  classDef safe fill:#fff0c2,stroke:#c48a00;
+  class A,B,C,D,E,F stage;
+  class G,H,I,J safe;
